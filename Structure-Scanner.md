@@ -8,12 +8,13 @@ Prefer the use of “Builder Worlds” – flat worlds with no structure gen tur
 
 Two essential tools to use when structure building are:
 
-[Build Helper 2](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2297274-build-helper-v1-0-0-wands-that-help-with-building)
+[Build Helper 2](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2297274-build-helper-v1-0-0-wands-that-help-with-building)  
+
 [Instant Blocks](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289100-instant-blocks-v1-5-4-instant-schematic-huge-tree)
 
 The Build Helper has simple to use point and click wands that allow multiple block generation or deletion and using them speeds construction enormously. Instant Blocks has a lot of structures itself, but also instant water blocks for filling oats and lakes etc. The AW mod itself comes with instant blocks and tools, but they may be cumbersome to use.
 
-Once you have created your structure, you may want to use the AW scanner to scan the building, and then have it appear in the biomes you want, using the AW World Gen system. If you also use AW Mob Spawner blocks in the structure, and set them up before you scan the building, when the structure spawns, and players come within range, the mob spawner will spawn the mobs you set for it. These mobs can be any mobs from any mods you have loaded. Custom Mob Spawner is covered [here](https://github.com/shadowmage45/AncientWarfare2/wiki/Custom_Spawner).
+Once you have created your structure, you may want to use the AW scanner to scan the building, and then have it appear in the biomes you want, using the AW World Gen system. If you also use AW Mob Spawner blocks in the structure, and set them up before you scan the building, when the structure spawns, and players come within range, the mob spawner will spawn the mobs you set for it. These mobs can be any mobs from any mods you have loaded. Custom Mob Spawner is covered [here](https://github.com/shadowmage45/AncientWarfare2/wiki/Custom-Spawner).
 
 Ok, so you have your floating structure, how do you scan it?
 
