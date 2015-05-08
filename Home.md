@@ -1,5 +1,6 @@
 Welcome to the AncientWarfare2 wiki!
 
-*  [Structure Scanner Tutorial](https://github.com/shadowmage45/AncientWarfare2/wiki/Structure-Scanner)
+### MohawkyMagoo Tutorials
+*  [Structure Scanner(https://github.com/shadowmage45/AncientWarfare2/wiki/Structure-Scanner)
 
-*  [Custom Spawner Tutorial](https://github.com/shadowmage45/AncientWarfare2/wiki/Custom-Spawner)  
+*  [Custom Spawner](https://github.com/shadowmage45/AncientWarfare2/wiki/Custom-Spawner)  
