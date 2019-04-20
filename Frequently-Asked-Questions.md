@@ -1,7 +1,6 @@
 ### Where can I find more information? Is there an up to date wiki/manual? 
 
-There is an **ingame** manual book item, named _Treatise on principles of Ruling_. That is the officially maintained guide, online unofficial wikis mostly provide outdated information, but we welcome any initiative if you'd like to contribute/update to one of those.
-**You receive the book when you craft your first AW item/block or you can find it as loot.**
+There is an **ingame** manual book item, named _Treatise on principles of Ruling_. **You receive the book when you craft your first AW item/block or you can find it as loot.** That is the officially maintained guide, online unofficial wikis mostly provide outdated information, but we welcome any initiative if you'd like to contribute/update to one of those.
 
 ***
 
