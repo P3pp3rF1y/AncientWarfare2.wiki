@@ -5,6 +5,17 @@ There is an **ingame** manual book item, named _Treatise on principles of Ruling
 
 ***
 
+### How do I share my NPCs and blocks with my friend? My friend's NPCs are hostile / have red name tag, how do I change it?
+
+You can make teams using the vanilla scoreboard commands or FTBUtils:
+The team only needs to be made once
+
+`/scoreboard teams add *YOUR_TEAM*`
+
+but both players must join it
+
+`/scoreboard teams join *YOUR_TEAM*`
+
 ###  "The NPC's are not spawning! They just look like empty boxes / white names! The mod is broken!"
 
 Well, no it isn't - its just that **you are in creative mode**, **and NPC's don't spawn in creative mode**. Its supposed to be this way. It allows builders of structures to position NPC's and set their spawn distances for staged progression style gameplay to prevent all the NPC's of a structure all spawning at once and rushing you as a big mob.  Its also much better performance wise - as it prevents all those NPC's spawning if you are generating a world by flying around. Its also much better game-play wise as those NPC's don't get killed off by mobs etc just because you passed a structure and didn't go in.
@@ -88,3 +99,11 @@ For NPC spawner blocks the following (player) activation ranges are recommended:
 * Infantry: 6 - 24
 
 Obviously, when setting up a structure you can amend an NPC's activation range as you wish, to create ambushes and have the NPC's appear and react at the right times.
+
+***
+
+### Why don't AW Structures have Dynamic Trees? Will you support Dynamic Trees?
+
+No, the structures don't have them, no they can't have them, no we won't be doing support for it.
+Dynamic Trees tree models are actually seperate objects. Trees in minecraft are not objects, they are nothing more than blocks that are placed in the world by a procedure that have no reference to each other that end up looking like trees. Dynamic trees ARE objects, but they don't have anything to refer to in order to generate trees from other mods, which is why there are third-party add-on's to generate dynamic trees that look like trees from BoP or other biome mods.
+To have proper compatibility with DynamicTrees, to have dynamic trees on AW structures, every tree on every prebuilt AW structure would have to be replaced with a Dynamic tree by the builder and rescanned. The mod would then have to have two full sets of strcutures, one for vanilla and one for Dynamic and it would have to detect which one the user has installed per world. Thats a VAST amount of work that nobody has any interest in doing. So no, no compatibility with Dynamic trees.
