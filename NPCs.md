@@ -1,1 +1,5 @@
-### Combat NPC
+## Combat NPC
+Soldier
+Commander
+
+## Farmer
