@@ -3,12 +3,12 @@ You can craft a Combat NPC with 2x Gold, 1x Food Bundle and 1x Wooden Sword. Thi
 
 ![](https://i.gyazo.com/41d7b1d052d2fa6c0a46315c635094fb.png)
 
-### Soldier (Sword)
-### Commander (Command Baton)
-### Medic (Axe)
-## Archer (Bow and Arrow)
-## Engineer (Hammer)
-
+You can set combat NPCs to specific classes by equipping them with the required tool/weapon.
+* Soldier (Sword)
+* Medic (Axe)
+* Engineer (Hammer)
+* Archer (Bow+Arrow)
+* Commander (Command Baton)
 
 
 ***
