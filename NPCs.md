@@ -1,5 +1,6 @@
 ## Combat NPC
-_Requires Research: Conscription_
+You can craft a Combat NPC with 2x Gold, 1x Food Bundle and 1x Wooden Sword. This recipe will require you to unlock **Conscription** through research.
+
 ![](https://i.gyazo.com/41d7b1d052d2fa6c0a46315c635094fb.png)
 
 ### Soldier (Sword)
