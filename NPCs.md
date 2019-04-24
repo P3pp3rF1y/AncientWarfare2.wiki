@@ -1,5 +1,5 @@
 ## Combat NPC
-_Requires Research: COnscription_
+_Requires Research: Conscription_
 ![](https://i.gyazo.com/41d7b1d052d2fa6c0a46315c635094fb.png)
 
 ### Soldier (Sword)
