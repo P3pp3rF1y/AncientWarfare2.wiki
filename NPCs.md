@@ -1,6 +1,14 @@
 ## Combat NPC
-Soldier
-Commander
+
+### Soldier (Sword)
+### Commander (Command Baton)
+### Medic (Axe)
+## Archer (Bow and Arrow)
+## Engineer (Hammer)
+
+
+
+***
 
 ## Farmer
 Tool: Hoe
