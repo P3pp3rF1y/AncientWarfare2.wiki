@@ -10,6 +10,9 @@ Uses: Crop Farm, Fish Farm, Reed Farm, Animal Farm, Mushroom Farm
 _Note: The quality of the hoe affects the speed of the farmer._
 
 ## Priest
+Priests must be crafted individually, they cannot be made by giving a worker a tool.
+
+Priests are able to revive NPCs that have died, they do this at the town hall.
 
 ## Craftsman
 
