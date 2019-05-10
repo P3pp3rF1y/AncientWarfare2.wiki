@@ -19,10 +19,8 @@ We are currently still debating adding handheld gunpowder weapons to the base AW
 * Other mod mounts
 * Grinding Wheel for wheat and ore powders
 * Slow down windmill rotation
-* Formations
-* Modded Tools and Weapons for NPCs
+* NPC Formations
 * NPC auto equip order
-* Gunpowder Weapons
 * Civilian NPC uses
 * Mod Filter on routing orders
 * Random Names for NPCs
