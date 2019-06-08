@@ -15,6 +15,8 @@ but both players must join it, even the one who made the team (if he wants to be
 
 `/scoreboard teams join *YOUR_TEAM*`
 
+***
+
 ###  "The NPC's are not spawning! They just look like empty boxes / white names! The mod is broken!"
 
 Well, no it isn't - its just that **you are in creative mode**, **and NPC's don't spawn in creative mode**. It's supposed to be this way. It allows builders of structures to position NPC's and set their spawn distances for staged progression style gameplay to prevent all the NPC's of a structure all spawning at once and rushing you as a big mob.  Its also much better performance wise - as it prevents all those NPC's spawning if you are generating a world by flying around. Its also much better game-play wise as those NPC's don't get killed off by mobs etc just because you passed a structure and didn't go in.
