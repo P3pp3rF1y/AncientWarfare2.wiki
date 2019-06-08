@@ -11,7 +11,7 @@ The team only needs to be made once
 
 `/scoreboard teams add *YOUR_TEAM*`
 
-but both players must join it
+but both players must join it, even the one who made the team (if he wants to be part of it)
 
 `/scoreboard teams join *YOUR_TEAM*`
 
