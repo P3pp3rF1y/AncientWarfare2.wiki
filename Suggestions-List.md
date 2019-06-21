@@ -11,6 +11,10 @@ The Mod's long term plans do include improving the AI of pathing for all NPCs. T
 We will add compatibility for many of the most common tool and weapons mods, like Tinker's Construct and Spartan Weaponry 
 ### Gunpowder Weapons
 We are currently still debating adding handheld gunpowder weapons to the base AW mod, since it is a bit out of our time range.
+### Vehicle Improvements
+The Vehicles are still Work in Progress, and eventually, there will be a full config setup for them.
+### Hiring Faction NPCs to your side
+This is a very long term goal for the mod, and will take a long time to get to. 
 
 ## All Suggestions
 * Multiblock Waterwheels 
