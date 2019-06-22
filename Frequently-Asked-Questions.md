@@ -24,7 +24,7 @@ Well, no it isn't - its just that **you are in creative mode**, **and NPC's don'
 
 ***
 
-### How do I change Skins?
+### How do I change Skins? [Outdated information]
 
 Within the AW Config Folder, Create a folder called “npc”, then inside that create a folder called “skins” then copy this file: https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/skin_pack/skin_pack.meta
 And place it in that folder, along with all your custom skins. 
