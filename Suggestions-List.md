@@ -54,3 +54,4 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * NPC Nametags change color depending on hostility
 * Support Conquest Reforged Biomes
 * Compatability with Waystones Mod
+* Multiple upkeep points and the NPC would take out of the closest one
