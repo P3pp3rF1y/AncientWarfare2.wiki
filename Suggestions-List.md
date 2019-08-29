@@ -56,4 +56,5 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Compatability with Waystones Mod
 * Multiple upkeep points and the NPC would take out of the closest one
 * Giving coins to NPCs to increase their max health to allow experience to tick higher up. 
-* Crown armor piece for players and NPCs 
+* Crown armor piece for players and NPCs.
+* Archer NPCs consume non-regular arrows given to them in their off hand slot.
