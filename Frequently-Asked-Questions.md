@@ -1,4 +1,4 @@
-##### Table of Contents  
+# Table of Contents  
 [Headers](#headers)  
 [Where can I find more information? Is there an up to date wiki/manual?](#where-can-i-find-more-information-is-there-an-up-to-date-wikimanual)  
 
