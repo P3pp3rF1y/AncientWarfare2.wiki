@@ -16,11 +16,10 @@
 ### 
 ## FAQ
 
-https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions#where-can-i-find-more-information-is-there-an-up-to-date-wikimanual
-
 
 ### Where can I find more information? Is there an up to date wiki/manual? 
 
+**If the text looks odd in the manual, or runs over the pages, you have Optifine in your pack, which is known to cause this issue. Removing Optifine solves the issue.**
 There is an **ingame** manual book item, named _Treatise on principles of Ruling_. **You receive the book when you craft your first AW item/block or you can find it as loot.** That is the officially maintained guide, online unofficial wikis mostly provide outdated information, but we welcome any initiative if you'd like to contribute/update to one of those.
 
 ***
