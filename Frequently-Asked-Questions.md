@@ -1,8 +1,7 @@
 # Table of Contents  
-[Headers](#headers)  
 [Where can I find more information? Is there an up to date wiki/manual?](#where-can-i-find-more-information-is-there-an-up-to-date-wikimanual)  
 
-## Headers
+## FAQ
 
 https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions#where-can-i-find-more-information-is-there-an-up-to-date-wikimanual
 
