@@ -2,7 +2,7 @@
 * [Where can I find more information? Is there an up to date wiki/manual?](#where-can-i-find-more-information-is-there-an-up-to-date-wikimanual)
 * [How do I share my NPCs and blocks with my friend? My friend's NPCs are hostile / have red name tag, how do I change it?](#how-do-i-share-my-npcs-and-blocks-with-my-friend-my-friends-npcs-are-hostile--have-red-name-tag-how-do-i-change-it)
 * ["The NPC's are not spawning! They just look like empty boxes / white names! The mod is broken!"](#the-npcs-are-not-spawning-they-just-look-like-empty-boxes--white-names-the-mod-is-broken)
-* [How do I change Skins? [Outdated information]](#how-do-i-change-skins-outdated-information)
+* [How do I change Skins?](#how-do-i-change-skins)
 * [What are coins worth?](#what-are-coins-worth)
 * [Add [...] gunpowder weaponry](#add-blank-gunpowder-weaponry)
 * [How can I hide or display the (white) bounds of the warehouse and workstations?](#how-can-i-hide-or-display-the-white-bounds-of-the-warehouse-and-workstations)
@@ -45,12 +45,9 @@ Well, no it isn't - its just that **you are in creative mode**, **and NPC's don'
 
 ***
 
-### How do I change Skins? [Outdated information]
+### How do I change Skins?
 
-Within the AW Config Folder, Create a folder called “npc”, then inside that create a folder called “skins” then copy this file: https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/skin_pack/skin_pack.meta
-And place it in that folder, along with all your custom skins. 
-Finally, modify the skin_pack.meta to change the file name on the right of the equal sign to your custom file name. You can copy entries for the NPC types if you want to have multiple skins for a single type
-
+Within the AW Config Folder, Create a folder called “npc”, then inside that create a folder called “skins”. Finally, place your skins in the proper .PNG format inside that that folder. They should load under the custom tag in the NPC GUI, Skin Selection GUI.
 ***
 
 ### What are coins worth?
