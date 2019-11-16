@@ -2,6 +2,7 @@ Welcome to the AncientWarfare2 wiki!
 
 # Manual Content
 [Research System](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Research-System)
+[Torque Energy System](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Torque-Energy-system)
 
 # Pages
 
