@@ -3,9 +3,8 @@ Ancient Warfare has its own power system, known as Torque, to allow Ancient Warf
 
 ## Torque Generation
 The Ancient Warfare Hammer item can be used by the player to produce torque, to rotate blocks including Torque tiles and machines, or as a weapon. You can use the “Z’ key to toggle mods, and use left click to attack, and right click to perform the special operations. Hover over the Hammer to view the tooltip. 
-INSERT Windmill1.jpg
-IINSERT Windmill2.jpg
-Windmill
+
+### Windmill
 The Windmill is a multi-block structure for generating torque. It consists of a windmill control block and windmill blade blocks. The size of the windmill blade blocks being any odd size from a minimum of 5x5 to a maximum of 17x17, one block thick. Once the blade blocks are correctly arranged, they will render into the actual blades of a windmill. Place the windmill controller block on either side of the central shaft of the blades. Two control blocks will provide no benefit, only one controller will receive power. The larger the windmill, the more Torque is outputted.
 
 ### Waterwheel
