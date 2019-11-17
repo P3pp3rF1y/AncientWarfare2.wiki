@@ -8,23 +8,23 @@ Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare.
 Civilizations
 “Civilised” factions are categorised as civilisations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
 * [Norska](#Norska) - Colour (Light Blue) 
-* Xoltec - Colour (Orange)
-* Empire - Colour (Purple) 
-* Noggs - Colour (Emerald Green) 
-* Witchbane - Colour (White) 
-* Sarkonids - Colour (Red)
+* [Xoltec](#Xoltec)- Colour (Orange)
+* [The Empire](#The-Empire)- Colour (Purple) 
+* [Noggs](#Noggs)- Colour (Emerald Green) 
+* [Witchbane](#Witchbaners)- Colour (White) 
+* [Sarkonids](#Sarkonids)- Colour (Red)
 
 “Tribal” factions are categorised as Tribal because they do not generate unwalled towns or walled cities and generally have smaller tribal villages - and usually have no artillery siege engines
-* Buffloka - Colour (Green) 
-* Zimba - Colour (Yellow)
-* Pirates - Colour (Ochre) 
-* Brigands - Colour (Brown) 
-* Kongs - Colour (Dark Green)  
-* Orcs - Colour - (Dark Grey) 
-* Demons - Colour - (Scarlet) 
-* The Undead - Colour - (Light Grey) 
-* The Malice (Evil) - Colour (Black) 
-* The Guardians (Good) - Colour (Light Green)
+* [Buffloka](#Bufflokas)- Colour (Green) 
+* [Zimba](#Zimba)- Colour (Yellow)
+* [Pirates](#Pirates)- Colour (Ochre) 
+* [Brigands](#Brigands)- Colour (Brown) 
+* [Kongs](#Kongs)- Colour (Dark Green)  
+* [Orcs](#Orcs)- Colour - (Dark Grey) 
+* [Demons](#Demons)- Colour - (Scarlet) 
+* [The Undead](#The-Undead)- Colour - (Light Grey) 
+* [The Malice](#The-Malice) (Evil) - Colour (Black) 
+* [The Guardians](#The-Guardians) (Good) - Colour (Light Green)
 
 ***
 
