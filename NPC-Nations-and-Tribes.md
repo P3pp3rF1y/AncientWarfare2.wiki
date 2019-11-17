@@ -8,7 +8,7 @@ Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare.
 Civilizations
 “Civilised” factions are categorised as civilisations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
 * [Norska](#Norska) - Colour (Light Blue) 
-* [Xoltec](#Xoltec)- Colour (Orange)
+* [Xoltec](#Xoltec) - Colour (Orange)
 * [The Empire](#The-Empire)- Colour (Purple) 
 * [Noggs](#Noggs)- Colour (Emerald Green) 
 * [Witchbane](#Witchbaners)- Colour (White) 
