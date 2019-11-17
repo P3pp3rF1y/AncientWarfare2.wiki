@@ -19,7 +19,7 @@ The Sterling Generator generates Torque by burning fuel, producing 1 Torque per 
 The Hand-Cranked Generator produces Torque from player or NPC input. The Craftsman and Worker NPC will view it as a worksite, and the player may produce power through it by right-clicking with a Hammer in work mode. 
 
 ## Torque Transfer and Storage
-Ancient Warfare provides a method of transferring Torque power from any of the generators to the Torque consuming machines or Torque Storage blocks. The Hammer can be used to rotate these blocks, but as a general rule of thumb, build your transfer system** FROM the consumers TO the producer**. The amount of Torque inside a Torque tile can be found by right clicking on a Torque tile with an empty hand. This will show the amount of power stored, the amount of power coming in, the amount of power going out, and the amount of power lost due to friction.
+Ancient Warfare provides a method of transferring Torque power from any of the generators to the Torque consuming machines or Torque Storage blocks. The Hammer can be used to rotate these blocks, but as a general rule of thumb, build your transfer system ** FROM the consumers TO the producer. ** The amount of Torque inside a Torque tile can be found by right clicking on a Torque tile with an empty hand. This will show the amount of power stored, the amount of power coming in, the amount of power going out, and the amount of power lost due to friction.
 
 ### Torque Shafts
 Torque Shafts serve as the most common part of a Torque transfer system. It has a single input and output side, and can only transfer Torque in a straight line. It has the least Torque loss, is cheaper to make, and is the simplest transfer block.  
