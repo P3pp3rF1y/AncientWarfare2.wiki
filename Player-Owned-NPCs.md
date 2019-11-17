@@ -1,6 +1,8 @@
 # Ancient Warfare Player Owned NPCs
 All NPCs are spawned from spawning items, which can be crafted in Survival in the Engineering Table with the proper Research. Use JEI/NEI for the recipes. By default, the NPCs home position is the same block that it was spawned on. It will always return to this point during night time, or when it comes under attack. 
+
 NPCs fall into three major categories: Worker, Combat, and Utility. Worker NPCs are meant to be used on the Machines, and fall into configurable roles: Farmer, Lumberjack, Miner, Craftsman, and Researcher. Combat NPCs are meant to be used for defense and offense, and also split into configurable roles: Soldier, Archer, Commander, Medic, Siege Engineer, and Engineer. Utility NPCs fulfill various other jobs, and split into Courier, Trader, Priest, and Bard. 
+
 All NPCs have a Interaction GUI accessible by right clicking on the NPC. In this GUI, the NPCs have main hand, off-hand, armor, and order slots, all of which can be customized by the Player. The GUI also includes a name entry, and a skin entry, which allow you to customize the name and skin of the NPC. The other buttons in the GUI are for utility and logistical purposes. “Toggle Follow”, which causes the NPC to follow the Player, which can also be accomplished by sneak-right clicking on the NPC. “Set Home” which sets the NPCs home point to wherever it is standing. “Clear Home” which completely removes the NPC’s home point. “Repack”, which allows you to return the NPC back to its spawning item with any customization saved, and then can be placed back down wherever the player likes. And finally, “Creative GUI”, which as the name implies, is only accessible by a player when in creative, and contains advanced options. 
 
 ## Upkeep Mechanics
@@ -11,6 +13,7 @@ To use a Upkeep Order, press the “z” key with the Upkeep Order in your hand 
 
 ### Townhall
 The Town Hall block functions as an auto-assignable upkeep point for its owner’s NPCs. NPCs in range will automatically select the closest Town Hall as their upkeep point if no Upkeep Orders are present. This will also override an upkeep point assigned by command baton. The Town Hall has a modest sized inventory for storing food for NPC upkeep. 
+
 The Town Hall additionally serves as a death tracker for any NPCs that died within its range. Players may view this list by pressing the ‘Death List’ button in the Town Hall GUI. The list may be cleared out manually by pressing the ‘Clear List’ button in the death list GUI. Priests use this death list to track potential resurrection targets, so do not clear the list if you want to resurrect any of the NPCs on it.
 
 ### Command Baton
@@ -23,6 +26,7 @@ The Command Baton gives a player the means to issue orders to owned or same-team
 
 ## Worker NPC
 The Worker NPC is the generic survival spawned NPC. Without any equipped tools, the NPC does not have any role or job. They must be given a tool to give them a job and the ability to work at the appropriate Machines. The only thing this NPC does is eat your food, so make sure to give them a job as soon as possible. 
+
 For all Workers, the material quality of the equipment will contribute to the worker’s effectiveness and work output.  A workers level will also contribute to his effectiveness at his current task. Workers will automatically return to their home point at night or whenever it is raining. If a Worker NPC spots a hostile entity they will broadcast an alert and begin moving towards the nearest Town Hall/home point while attempting to evade the enemy.  If no Town Hall is present, or home point set, they will continue working like normal.  Other nearby NPCs may respond to this broadcast in different manners – other nearby Workers and Utility NPCs will begin to flee as well, while nearby Combat NPCs may move to attack the enemy. 
 	
 ### Work Orders
@@ -90,7 +94,9 @@ The Trader is a player-configurable mobile bartering station. The trader must be
 
 ### Trade Orders
 The Trade Order is used by the Trader NPC to determine its route, its trades, and its restock options. Similarly to previous orders, adding points to the route of the Trade Order can be done by holding the Order in your hand, and clicking the “z” key. Adding points to the Deposit/Withdraw list in the Restock can be done using the “x” key and the “c” key, respectively. To set these points up correctly, right click to open the GUI. Along the top of this GUI are three tabs, Trade, Route, and Restock. 
+
 To start in the Trade tab, click on the “Add New Trade”, and now two 3x3 grids will pop up, with an arrow point from the left one to the right one, and next to these, there are up, delete, and down buttons, which can manipulate the place of the trade in the order or remove it. To set up the trade, place what you want to sell in the right grid, and what should be traded for it in the left one. 
+
 Moving on to the Route tab, here you can see all the points added by the “z” key, and the same up, delete, and down buttons to manipulate the order. Next to these buttons is a upkeep checkbox and a Delay time entry box. The upkeep checkbox tells the Trader to go get its upkeep after it finishes at that point, and perform any Restock options it might have set up. This should be used for the first or last order in the list, since the Trader will then repeat its route again. The Delay entry box is the amount of seconds the Trader should spend waiting at this point in the route.
 Finally the Restock tab, where the points for the withdrawal of the items for the trade, and the deposit of the goods gained through this trade, are stored. There can only be one point for each of these options, and the side specific withdrawal, if necessary, can be manipulated here. To add a item to either option, click on either the Add Deposit/Withdraw Entry button, and put an item in the filter slot that appears. Next to this slot is the type of transfer you want to occur, and next to this is the delete button to remove that item filter. To add more items, simply add more entries.
 
