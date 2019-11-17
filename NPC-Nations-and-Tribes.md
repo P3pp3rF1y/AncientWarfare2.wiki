@@ -136,7 +136,7 @@ In the dark regions beyond the real world, known to many as the Nether, dark for
 Adventurers should beware of finding Demonic Portals to their Nether Cities, or of Sorcerers and Dark Lords who may summon them for a limited time, to do their bidding in the world of men. 
 Demons are powerful and almost unkillable creatures of great power and not to be treated lightly.
 
-### Undead
+### The Undead
 Flag Colour (Light Grey) 
 In decaying deserted tombs. In ancient crypts and mausoleums. In door sealed vaults with verdigris crumbling doors, and long forgotten graveyards, the unquiet dead linger and remain. In abandoned ancient places, concealed in the dark, Lich Lords and Ghost Kings, Wraith Lords and the yet living Mummies of those who once ruled long vanished empires seethe and fester with their hatred of the living and marshal their undead hosts to make war. 
 Undead warriors can be hard to beat, yet their weakness to the sun’s rays and gold and silver weapons can be their undoing. 
