@@ -1,5 +1,6 @@
 # Ancient Warfare Machines
-The Ancient Warfare Machines are a way to automate most functions in Minecraft, and all of them use Torque as energy to perform its task. The Machines can also be worked on by an appropriate NPC worker. All Machines use a side of the block specific inventory system, since most Machines have multiple inventories, and the side of the block determines which inventory items are going to be located. These Sides can be customized by clicking on the button “Sides” located on the bottom left corner of most Machine GUIs. By default, the “Top” inventory is set to the bottom of the block, the “Middle” inventory is set to the front of the block, and the “Bottom” inventory is set to the top of the block. 
+The Ancient Warfare Machines are a way to automate most functions in Minecraft, and all of them use Torque as energy to perform its task. The Machines can also be worked on by an appropriate NPC worker. All Machines use a side of the block specific inventory system, since most Machines have multiple inventories, and the side of the block determines which inventory items are going to be located. These Sides can be customized by clicking on the button “Sides” located on the bottom left corner of most Machine GUIs. By default, the “Top” inventory is set to the bottom of the block, the “Middle” inventory is set to the front of the block, and the “Bottom” inventory is set to the top of the block.
+ 
 Ancient Warfare strives to be compatible with as many mods as possible, and is currently directly compatible with Biomes O’ Plenty’s trees, fruits, and grass (for tilling) , Forestry’s trees, Harvestcrafts fruits, Growthcraft's Apples, Hops, Grapes, Bamboo, and Rice, Immersive Engineering’s hemp, Natura’s crops, trees, and fruits, Ore Berries’ fruits, Ore Shrubs’ fruits, Rustic’s trees and fruits, and Random Thing’s fertilized dirt. If you have a mod that AW does not support, please do contact the AW Dev team!
 
 ### Crop Farm
@@ -27,6 +28,7 @@ The Auto Crafting Station is a worksite devoted to the automation of crafting.  
 
 ### Chunkloaders 
 Chunkloaders force Minecraft to keep specific world chunks loaded and ticking.  This removes the requirement of a player being nearby for the world to be active, but only for those chunks under the effect of the Chunkloader.  This allows for worksites to continue functioning, NPCs to continue doing their thing, and overall for the game to run like normal for effected chunks. 
+
 The ‘Simple Chunk Loader’ loads a 3x3 chunk area centered on the chunk it is placed in.  The ‘Deluxe Chunk Loader’ has a GUI where you may configure which chunks around it are to be loaded (the top of the GUI denotes north, the chunkloader is in the center).  It may load any chunks in a 5x5 area, up to 25 total chunks. 
 There are also Chunkloader upgrades for Machines, which load all chunks that the Machine control block or its bounds intersect, this will allow that Machine to function as normal without any players nearby. Similarly, the Quarry Chunkloader does the same thing for the Quarry. This can be useful for large Quarries. 
 
@@ -36,5 +38,7 @@ Mailboxes serve as a late to end-game item-teleportation system.  Item travel ti
 
 ### Machine Upgrades
 The Machine Upgrades provide bonuses to Machines, and can be placed into most machines by shift right-clicking on the Machines control block. Bounds Upgrades for most machines come in two sizes, Medium, which increases the max bounds to 9x9, and Large, which increases the max bounds to 16x16. All farm type machines can take Bounds Upgrades, which is adjustable in the Bounds screen. The Quarry has its own Bounds Upgrades, which also come in two size, Quarry Medium, which increases the max bounds to 32x32, and Quarry Large, which increases the max bounds to 64x64. 
+
 Tool Quality Upgrades come in three tiers, Basic, Intermediate, and Advanced, which increase the efficiency of the machine in increasing amounts. When placed in quarries, Basic gives the ability to harvest at an Iron pickaxe level, the Intermediate gives the ability to harvest at a Diamond pickaxe level, and the Advanced gives the ability to harvest any breakable block. 
+
 The Enchanted Tools Upgrades come in two levels, Lightly Enchanted and Heavily Enchanted, which increase efficiency of the machines increasing amounts (smaller than the Quality Upgrades). The Lightly Enchanted upgrade gives the equivalent of “Looting I” and “Fortune I” for harvesting blocks or killing animals. The Heavily Enchanted upgrade gives the equivalent of “Looting II” and “Fortune II” for harvesting blocks or killing animals.
