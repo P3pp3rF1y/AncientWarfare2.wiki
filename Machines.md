@@ -27,7 +27,8 @@ The Auto Crafting Station is a worksite devoted to the automation of crafting.  
 
 ### Chunkloaders 
 Chunkloaders force Minecraft to keep specific world chunks loaded and ticking.  This removes the requirement of a player being nearby for the world to be active, but only for those chunks under the effect of the Chunkloader.  This allows for worksites to continue functioning, NPCs to continue doing their thing, and overall for the game to run like normal for effected chunks. 
-The ‘Simple Chunk Loader’ loads a 3x3 chunk area centered on the chunk it is placed in.  The ‘Deluxe Chunk Loader’ has a GUI where you may configure which chunks around it are to be loaded (the top of the GUI denotes north, the chunkloader is in the center).  It may load any chunks in a 5x5 area, up to 25 total chunks. \n There are also Chunkloader upgrades for Machines, which load all chunks that the Machine control block or its bounds intersect, this will allow that Machine to function as normal without any players nearby. Similarly, the Quarry Chunkloader does the same thing for the Quarry. This can be useful for large Quarries. 
+The ‘Simple Chunk Loader’ loads a 3x3 chunk area centered on the chunk it is placed in.  The ‘Deluxe Chunk Loader’ has a GUI where you may configure which chunks around it are to be loaded (the top of the GUI denotes north, the chunkloader is in the center).  It may load any chunks in a 5x5 area, up to 25 total chunks. 
+There are also Chunkloader upgrades for Machines, which load all chunks that the Machine control block or its bounds intersect, this will allow that Machine to function as normal without any players nearby. Similarly, the Quarry Chunkloader does the same thing for the Quarry. This can be useful for large Quarries. 
 
 
 ### Mailbox
