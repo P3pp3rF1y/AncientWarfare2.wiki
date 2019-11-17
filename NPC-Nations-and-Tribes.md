@@ -7,7 +7,7 @@ If you want to change your relations with Nations or Tribes, you may trade with 
 Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare. In the world of AW players will meet many different civilisations and tribes with which to interact with. Some will be friendly, some neutral, and some hostile.
 Civilizations
 “Civilised” factions are categorised as civilisations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
-* Norska - Colour (Light Blue) 
+* [Norska](#Norska)- Colour (Light Blue) 
 * Xoltec - Colour (Orange)
 * Empire - Colour (Purple) 
 * Noggs - Colour (Emerald Green) 
