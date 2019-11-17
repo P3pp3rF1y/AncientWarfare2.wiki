@@ -7,19 +7,19 @@ If you want to change your relations with Nations or Tribes, you may trade with 
 Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare. In the world of AW players will meet many different civilisations and tribes with which to interact with. Some will be friendly, some neutral, and some hostile.
 Civilizations
 “Civilised” factions are categorised as civilisations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
-* Noggs - Colour (Emerald Green) 
-* Empire - Colour (Purple) 
-* Witchbane - Colour (White) 
-* Xoltec - Colour (Orange) 
 * Norska - Colour (Light Blue) 
+* Xoltec - Colour (Orange)
+* Empire - Colour (Purple) 
+* Noggs - Colour (Emerald Green) 
+* Witchbane - Colour (White) 
 * Sarkonids - Colour (Red)
 
 “Tribal” factions are categorised as Tribal because they do not generate unwalled towns or walled cities and generally have smaller tribal villages - and usually have no artillery siege engines
-* Zimba - Colour (Yellow) 
-* Kongs - Colour (Dark Green) 
 * Buffloka - Colour (Green) 
+* Zimba - Colour (Yellow)
 * Pirates - Colour (Ochre) 
 * Brigands - Colour (Brown) 
+* Kongs - Colour (Dark Green)  
 * Orcs - Colour - (Dark Grey) 
 * Demons - Colour - (Scarlet) 
 * The Undead - Colour - (Light Grey) 
@@ -46,15 +46,6 @@ The Xoltecs are a military society having many castes of warriors belonging to d
 Xoltecs are insular and are rarely encountered outside their high barren Mesa’s. \nXoltec Death Priests are the true rulers of Xoltec society and are greatly feared. Those of highest power can often summon Demons from the Nether to attack intruders, and their temples are often filled with treasures offered to their Demonic Gods. However, travellers and adventurers should beware, for they also are protected by many guardians and tricks and traps. 
 Xoltecs are feared by other tribes and kingdoms due to their habit of sacrificing travellers to their Demonic Gods and are consequently at war with everyone. 
 Xoltec traders specialise in gems, obsidian, colourful dyes and the produce of their intensive farming.
-
-### Kongs
-Flag Colour (Dark Green) 
-Deep in the steaming fetid jungles the frenetic sound of beating drums warns the traveller that he is entering the tribal lands of the fearsome Kongs. The Kongs sharpen their teeth to points, the better to eat up the victims the capture, for the Kongs are cannibals who look upon travellers and adventurers as their next lunch, served up perhaps with guava beans and a nice chianti. 
-The Kongs dwell in tree houses concealed amidst the lofty branches of great jungle trees and unwary travellers may find themselves caught in one of their many covered pits beneath them that they use as traps. 
-Whilst little is known of the Kongs, they are said to worship a giant Ape of some kind and to sacrifice maidens to him at full moons. 
-The Kongs are primitive warriors and rely on bows and arrows and spears to fight from a distance. But beware – sometimes their arrows can be poisoned. 
-Kong Shaman are said to be able to summon giant apes to protect their sacrificial sites, and perhaps the highest powered amongst them may even be able to summon their terrible God himself – the King of Kongs! 
-Kong traders specialise in jungle woods, cocoa and leather and have a fondness for rotten flesh of any kind in return.
 
 ### The Empire
 Flag Colour (Purple) 
@@ -117,6 +108,15 @@ Brigands can be found in tented camps, ruined towers, caves, abandoned villages 
 Brigands are not tough warriors, but often appear in large numbers. 
 Brigand Priests are heretics and whilst the are able to heal their own followers, they are also able to throw poison flasks at their enemies.
 Brigand Traders sell off the items they loot and steal from travellers in return for gold, for Brigands are greedy in the extreme and gold is all they desire.
+
+### Kongs
+Flag Colour (Dark Green) 
+Deep in the steaming fetid jungles the frenetic sound of beating drums warns the traveller that he is entering the tribal lands of the fearsome Kongs. The Kongs sharpen their teeth to points, the better to eat up the victims the capture, for the Kongs are cannibals who look upon travellers and adventurers as their next lunch, served up perhaps with guava beans and a nice chianti. 
+The Kongs dwell in tree houses concealed amidst the lofty branches of great jungle trees and unwary travellers may find themselves caught in one of their many covered pits beneath them that they use as traps. 
+Whilst little is known of the Kongs, they are said to worship a giant Ape of some kind and to sacrifice maidens to him at full moons. 
+The Kongs are primitive warriors and rely on bows and arrows and spears to fight from a distance. But beware – sometimes their arrows can be poisoned. 
+Kong Shaman are said to be able to summon giant apes to protect their sacrificial sites, and perhaps the highest powered amongst them may even be able to summon their terrible God himself – the King of Kongs! 
+Kong traders specialise in jungle woods, cocoa and leather and have a fondness for rotten flesh of any kind in return.
 
 ### Orcs
 Flag Colour (dark grey) 
