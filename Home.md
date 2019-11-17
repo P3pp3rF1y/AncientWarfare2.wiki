@@ -11,6 +11,8 @@ Welcome to the AncientWarfare2 wiki!
 
 [Player Owned NPCs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Player-Owned-NPCs)
 
+[NPC Nations and Tribes](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/NPC-Nations-and-Tribes)
+
 # Pages
 
 [FAQs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions)
