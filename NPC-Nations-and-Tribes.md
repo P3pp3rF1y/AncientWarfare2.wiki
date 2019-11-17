@@ -77,6 +77,8 @@ Sarkonid Emirs are skilful and cunning fighters and are difficult to beat becaus
 Sarkonid priests can resurrect fallen Sarkonids in battle and may call upon desert Djinns to aid them. 
 Sarkonid traders have a very wide range of materials and items to trade and Sarkonid bazaars are legendary places to visit and trade.
 
+
+
 ## Tribes
 ### Bufflokas
 Flag Colour (Green) 
