@@ -9,6 +9,8 @@ Welcome to the AncientWarfare2 wiki!
 
 [Warehouse](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Warehouse)
 
+[Player Owned NPCs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Player-Owned-NPCs)
+
 # Pages
 
 [FAQs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions)
