@@ -38,12 +38,6 @@ Norska raiders may be encountered at sea in their terrible dragon prowed Longshi
 Norskas are enemies of almost everyone, having no love for Orcs, Empires or Witchbaners in particular. 
 Norska traders specialise in northern woods, furs and leathers, amber and weapons.
 
-### Bufflokas
-Flag Colour (Green) 
-On the plains and prairies and the redwood and maple forests of the world, the wandering clan villages of the noble Bufflokas may be discovered. Proud and tenacious horse warriors, the Bufflokas hunt buffalo and beaver and cultivate corn and rice. Buffloka camps are made up of wigwams and lodges and are heavily defended, not by fortifications, but by the great numbers of warriors each camp supports and can call for reinforcement. 
-Buffloka Chieftains are valiant and hard to kill warriors, and Buffloka Shaman have healing abilities and may summon the Totem spirits to defend a village. 
-Buffloka traders specialise in furs and leathers beef steaks and accept tools and weapons in exchange.
-
 ### Xoltecs
 Flag Colour (Orange) 
 Xoltecs are found in the arid Mesa lands where they raise vast and massy ziggurats to the glory of their dark gods – the Demons of the Nether who they worship with blood sacrifice. 
@@ -61,13 +55,6 @@ Whilst little is known of the Kongs, they are said to worship a giant Ape of som
 The Kongs are primitive warriors and rely on bows and arrows and spears to fight from a distance. But beware – sometimes their arrows can be poisoned. 
 Kong Shaman are said to be able to summon giant apes to protect their sacrificial sites, and perhaps the highest powered amongst them may even be able to summon their terrible God himself – the King of Kongs! 
 Kong traders specialise in jungle woods, cocoa and leather and have a fondness for rotten flesh of any kind in return.
-
-### Zimba
-Flag Colour (Yellow) 
-On the broad Savannas, amidst the roving herds of elephants, buffalo and zebra are to be found the tribal villages of the mighty Zimba. Although renowned as a peace loving agricultural people, nevertheless the Zimba have many skilled and courageous warriors – their Leopard Warriors are greatly feared by those who have encountered them. 
-The Zimba may be met in their villages and their warrior patrols may be encountered on the savanna and savanna plateau. Zimba horsemen are swift and their bow shots long ranged and accurate -  they are wary of intruders into their lands and may or may not attack them. 
-Zimba Witchdoctors have healing powers and may summon lions to assist their warriors against intruders. 
-Zimba traders specialise in wheat, animal meat. Leather and hides and like metals in return.
 
 ### The Empire
 Flag Colour (Purple) 
@@ -100,6 +87,19 @@ Sarkonid priests can resurrect fallen Sarkonids in battle and may call upon dese
 Sarkonid traders have a very wide range of materials and items to trade and Sarkonid bazaars are legendary places to visit and trade.
 
 ## Tribes
+### Bufflokas
+Flag Colour (Green) 
+On the plains and prairies and the redwood and maple forests of the world, the wandering clan villages of the noble Bufflokas may be discovered. Proud and tenacious horse warriors, the Bufflokas hunt buffalo and beaver and cultivate corn and rice. Buffloka camps are made up of wigwams and lodges and are heavily defended, not by fortifications, but by the great numbers of warriors each camp supports and can call for reinforcement. 
+Buffloka Chieftains are valiant and hard to kill warriors, and Buffloka Shaman have healing abilities and may summon the Totem spirits to defend a village. 
+Buffloka traders specialise in furs and leathers beef steaks and accept tools and weapons in exchange.
+
+### Zimba
+Flag Colour (Yellow) 
+On the broad Savannas, amidst the roving herds of elephants, buffalo and zebra are to be found the tribal villages of the mighty Zimba. Although renowned as a peace loving agricultural people, nevertheless the Zimba have many skilled and courageous warriors – their Leopard Warriors are greatly feared by those who have encountered them. 
+The Zimba may be met in their villages and their warrior patrols may be encountered on the savanna and savanna plateau. Zimba horsemen are swift and their bow shots long ranged and accurate -  they are wary of intruders into their lands and may or may not attack them. 
+Zimba Witchdoctors have healing powers and may summon lions to assist their warriors against intruders. 
+Zimba traders specialise in wheat, animal meat. Leather and hides and like metals in return.
+
 
 ### Pirates
 Flag Colour (Ochre) 
