@@ -1,5 +1,7 @@
 # Ancient Warfare Torque Energy System
-Ancient Warfare has its own power system, known as Torque, to allow Ancient Warfare to have a fully stand-alone power system, while remaining compatible with other power systems such as RF. Torque is based off the real life physics principle of Torque and the power that entails. This means it is also affected by friction, and every Torque tile will incur loss of Torque due to it. \n RF is converted into Torque at a 10:1 ratio, and works as if it were a native connection, i.e, full input and output connectivity. This should work on any RF enabled mod. 
+Ancient Warfare has its own power system, known as Torque, to allow Ancient Warfare to have a fully stand-alone power system, while remaining compatible with other power systems such as RF. Torque is based off the real life physics principle of Torque and the power that entails. This means it is also affected by friction, and every Torque tile will incur loss of Torque due to it. 
+
+RF is converted into Torque at a 10:1 ratio, and works as if it were a native connection, i.e, full input and output connectivity. This should work on any RF enabled mod. 
 
 ## Torque Generation
 The Ancient Warfare Hammer item can be used by the player to produce torque, to rotate blocks including Torque tiles and machines, or as a weapon. You can use the “Z’ key to toggle mods, and use left click to attack, and right click to perform the special operations. Hover over the Hammer to view the tooltip. 
