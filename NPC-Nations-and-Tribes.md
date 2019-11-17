@@ -26,6 +26,8 @@ Civilizations
 * The Malice (Evil) - Colour (Black) 
 * The Guardians (Good) - Colour (Light Green)
 
+***
+
 ## Nations
 
 ### Norska 
@@ -78,7 +80,7 @@ Sarkonid priests can resurrect fallen Sarkonids in battle and may call upon dese
 Sarkonid traders have a very wide range of materials and items to trade and Sarkonid bazaars are legendary places to visit and trade.
 
 
-
+***
 ## Tribes
 ### Bufflokas
 Flag Colour (Green) 
