@@ -15,6 +15,8 @@ Welcome to the AncientWarfare2 wiki!
 
 [Structures ](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Structures)
 
+[Vehicles](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Vehicles)
+
 # Pages
 
 [FAQs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions)
