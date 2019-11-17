@@ -13,6 +13,8 @@ Welcome to the AncientWarfare2 wiki!
 
 [NPC Nations and Tribes](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/NPC-Nations-and-Tribes)
 
+[Structures ](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Structures)
+
 # Pages
 
 [FAQs](https://github.com/P3pp3rF1y/AncientWarfare2/wiki/Frequently-Asked-Questions)
