@@ -58,3 +58,4 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Giving coins to NPCs to increase their max health to allow experience to tick higher up. 
 * Crown armor piece for players and NPCs.
 * Archer NPCs consume non-regular arrows given to them in their off hand slot.
+* Appropriate Cavalry behavior.
