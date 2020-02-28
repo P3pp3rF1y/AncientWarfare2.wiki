@@ -44,6 +44,7 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * NPC Experiance Viewer 
 * Machines Passive Item Push upgrade
 * Warehouse to Machines interaction for production limits
+* Make it so that NPCs need sleep, and if they dont get to sleep their work speed, or combat effectiveness gets reduced
 * Adding modded farmland types
 * Visual Indicator of Upgrades in machines
 * Dynamic Trees support in tree farms
