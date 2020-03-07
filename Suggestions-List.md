@@ -61,3 +61,4 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Archer NPCs consume non-regular arrows given to them in their off hand slot.
 * Appropriate Cavalry behavior.
 * Scaling size of vehicles.
+* Catapults throw potions option.
