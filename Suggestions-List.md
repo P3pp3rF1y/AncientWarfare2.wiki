@@ -64,3 +64,4 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Catapults throw potions option.
 * Ballista multi-projectile ammunition. 
 * Add a block that would not be included in strucutre scans.
+* Add support for custom fertilizers.
