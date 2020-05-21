@@ -36,10 +36,7 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Option for NPCs to drop weapon or not
 * Add more Mobs to Animal Farm (rabbits)
 * Horses and NPCs move and controlling Carts
-* Gate and Drawbridge improvements
-        -Health viewing
-        -Engineers/Craftsman repair them
-        -Upgradable Doors
+* Gate and Drawbridge improvements -Health viewing -Engineers/Craftsman repair them -Upgradable Doors
 * Options for different Team protections on NPCs and blocks
 * NPC Experiance Viewer 
 * Machines Passive Item Push upgrade
@@ -63,6 +60,7 @@ This is a very long term goal for the mod, and will take a long time to get to.
 * Scaling size of vehicles.
 * Catapults throw potions option.
 * Ballista multi-projectile ammunition. 
-* Add a block that would not be included in strucutre scans.
+* Add a block that would not be included in structure scans.
 * Add support for custom fertilizers.
 * Add Player Owned NPCs convert Nation and Tribes NPCs.
+* NPCs open/close Gates
