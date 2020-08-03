@@ -11,6 +11,8 @@ The Windmill is a multi-block structure for generating torque. It consists of a 
 
 ![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Windmill1.jpg)
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Windmill2.jpg)
+
 ### Waterwheel
 The Waterwheel consists of the Waterwheel controller block, and some source of flowing water. The Waterwheel must face towards the source of flowing water, and once it is correctly oriented, the waterwheel will render and begin spinning. The waterwheel requires at least 3x3 blocks centered about the controller to render. 
 
