@@ -41,7 +41,7 @@ Stocking structures with NPCs and Mobs is vital to make them interesting and cha
 
 Before we look at how to use it, its important to understand a .cfg file that controls it.  In your AW config folder you will find  “AncientWarfareStructures.cfg” – within this doc is this section:  
 
-![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest1.jpg)
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Lootchest1.jpg)
 
 The AW loot chest placer is designed to register all loot chests and lists provided by Minecraft and by every Mod you have loaded in your personal game. But besides the standard dungeon and blacksmiths chests you will find the drops for individual mobs, as many mods list their mob drops this way. Because this makes a very long list for the tool, we have “excluded” a whole host of mob drops – and they appear as in the pic above, on the exclusion list, so will not appear in the selection GUI for the tool in game. 
 
