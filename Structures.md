@@ -49,9 +49,9 @@ If you are finding that mods we have not covered are also adding too many irrele
 
 Now we can begin to use the Loot Chest Placer Tool, available only in Creative. Right clicking with the tool in your hand will open its GUI, which displays all the available loot chest types. You can select the it by simply clicking on the type you want, and then adjust the amount of loot rolls you want. Loot rolls simply adjust the amount of loot will be placed in the chest. 0 means nothing will be placed there, 1 will apply the amount the loot chest is set to by default, 2 is double, 3 is triple, and so on. Once you have your type and amount of loot rolls selected, simply exit the GUI, and then you can right click with the tool to place the loot chest. You can place double chests by simply right clicking again next to an existing loot chest of the same type. You should NOT open these chests, since it will not spawn the loot properly if you have opened it. 
 
-![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest2.jpg)
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Lootchest2.jpg)
 
-![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest3.jpg)
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Lootchest3.jpg)
 
 ## Advanced Spawner
 AW has method of ensuring mobs spawn in certain places for your builds, in both an advanced mode of placing them in one offs, and more traditional vanilla constant spawning. 
