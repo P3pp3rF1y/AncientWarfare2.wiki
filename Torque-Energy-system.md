@@ -16,7 +16,7 @@ The Windmill is a multi-block structure for generating torque. It consists of a 
 ### Waterwheel
 The Waterwheel consists of the Waterwheel controller block, and some source of flowing water. The Waterwheel must face towards the source of flowing water, and once it is correctly oriented, the waterwheel will render and begin spinning. The waterwheel requires at least 3x3 blocks centered about the controller to render. 
 
-https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Waterwheel1.jpg
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Waterwheel1.jpg)
 
 ### Sterling Generator
 The Sterling Generator generates Torque by burning fuel, producing 1 Torque per tick as long as it has fuel. Anything registered as fuel can be used, and it will generate a constant power amount regardless of what the fuel is. Burn time is determined by vanilla burn time, or if it is a modded fuel, the burn time set by the mod. 
@@ -39,7 +39,7 @@ Torque Distributors are used to split a single Torque Shaft lines into multiple 
 ### Flywheel Storage 
 The Flywheel Storage system can be used for temporary energy storage, but as they do have high power loss in comparison to the Shafts, Junctions, and Distributors, Flywheels are not recommended for long term energy storage needs. Flywheels are a multiblock structure consisting of a Flywheel Controller block, and at least one Flywheel Energy Storage block. The Controller block should be placed on top of the Energy Storage block, which can be a maximum of 21 blocks tall. The Energy Storage blocks can also be arranged in a 3x3 multiblock, with the Controller on the top middle block. When properly setup, and with enough power in the Controller block, the Flywheel will begin to spin.
 
-https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Flywheel_Storage1.jpg
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Flywheel_Storage1.jpg)
 
 ### Tier Explanation
 Each of the above Transfer and Storage blocks come in three different tiers. These tiers are Light, Medium, and Heavy, each progressively more efficient than the previous. Lower tiers have lower Torque transfer ability, and higher Torque loss, while higher tiers have higher Torque transfer ability and lower Torque loss.
