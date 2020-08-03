@@ -4,6 +4,8 @@ Every Machine, Warehouse, and NPC placed by a Player belongs to that Player, and
 
 There is no way to join a Nations or Tribes, and this is an intended feature. The factions in the world are meant to be a present, independent force in your world, not something you can just join or take over from the inside. Most Neutral or Friendly NPC Nations and Tribes have traders that players can interact with.
 
+There are thousands Structures that populate the AW world, and many of the larger ones will have Nation and Tribe Banners located somewhere on them, usually in an obvious, central point. These Banners will allow you to fully conquer the structure, unlocking chests, disabling mining protections, and allowing redstone use. 
+
 “Civilised” factions are categorized as Nations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
 * [Norska](#Norska) - Colour (Light Blue) 
 * [Xoltec](#Xoltecs) - Colour (Orange)
