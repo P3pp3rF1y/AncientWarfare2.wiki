@@ -4,9 +4,7 @@ Every Machine, Warehouse, and NPC placed by a Player belongs to that Player, and
 
 There is no way to join a Nations or Tribes, and this is an intended feature. The factions in the world are meant to be a present, independent force in your world, not something you can just join or take over from the inside. Most Neutral or Friendly NPC Nations and Tribes have traders that players can interact with.
 
-
-Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare. In the world of AW players will meet many different civilizations and tribes with which to interact with. Some will be friendly, some neutral, and some hostile.
-Civilizations
+Nations
 “Civilised” factions are categorised as civilisations because beside their structures appearing in normal world gen, they will also generate their own unwalled towns and walled cities – plus they will frequently use artillery siege engines to defend them 
 * [Norska](#Norska) - Colour (Light Blue) 
 * [Xoltec](#Xoltecs) - Colour (Orange)
