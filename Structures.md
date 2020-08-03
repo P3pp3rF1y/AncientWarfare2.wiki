@@ -20,28 +20,38 @@ Gates can be opened by right clicking them, near the sides or the top if possibl
 * Now choose bottom right of where you want your gate to be and the same white bounding box will appear again. Press the Z key. 
 * Then, click the right mouse button on the floor of the center of the gate. The Gate should appear. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Gates1.jpg)
 
 To place Drawbridges is a very similar process, but has some key differences, follow the steps below to do it properly. First, we will start with this practice construction, and note that on both sides of the structure where the drawbridge is to start and end, the floor is sunk one block below the road on the end side, and the tower floor on the start side. This is so that when the drawbridge is in the down position, it is seamless with the two sides. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Drawbridge1.jpg)
+
 Now the most important thing when constructing the drawbridge gateway frame (the bit stuck up from the rest of the tower – made of stone bricks) is to understand that it must be as tall in blocks high, as the length of the blocks you intend it to span. In this case the length from the drawbridge start position to its end position, including the stone brick blocks it will sit in either side, is 11 blocks. This means that the “empty” part of the gateway the drawbridge will fit into has to be 11 blocks tall. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Drawbridge2.jpg)
 
 Now, the next steps are mostly the same as regular Gates. First, look at the lower left corner of where you want to put the Drawbridge, and the 1 block bounding block should appear. Press the Z key. Next, go to the top left corner, and see the bounding box appear, then press the Z key. Looking over the whole gateway, you should see the bounding box in proper setting. Next, go to the bottom of the gateway, and press right click on the floor of the gateway. 
 
 NOTE: Make sure to be facing out towards the way you want the Drawbridge to rotate down towards, if you’re facing the wrong way, the Drawbridge will open the wrong way. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Drawbridge3.jpg)
 
 ## Loot Chests
 Stocking structures with NPCs and Mobs is vital to make them interesting and challenging for players to explore and conquer. But when they have conquered your build, they must be rewarded! This is where loot chests have always been the traditional Minecraft reward system. AW is no different, but for structure builders we provide a handy tool called The Loot Chest Placer wand. 
 
 Before we look at how to use it, its important to understand a .cfg file that controls it.  In your AW config folder you will find  “AncientWarfareStructures.cfg” – within this doc is this section:  
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest1.jpg)
 
 The AW loot chest placer is designed to register all loot chests and lists provided by Minecraft and by every Mod you have loaded in your personal game. But besides the standard dungeon and blacksmiths chests you will find the drops for individual mobs, as many mods list their mob drops this way. Because this makes a very long list for the tool, we have “excluded” a whole host of mob drops – and they appear as in the pic above, on the exclusion list, so will not appear in the selection GUI for the tool in game. 
 
 If you are finding that mods we have not covered are also adding too many irrelevant or unneeded entries, you can add those items to the list above too. (post your additions on the AW forum or discord if you wish us to add them to the mod as standard exclusions) If you find you actually want to be able to select mob drops we have excluded – simply delete the entry in the list above, and it will reappear in the Loot Placer tool selection list in game. 
 
 Now we can begin to use the Loot Chest Placer Tool, available only in Creative. Right clicking with the tool in your hand will open its GUI, which displays all the available loot chest types. You can select the it by simply clicking on the type you want, and then adjust the amount of loot rolls you want. Loot rolls simply adjust the amount of loot will be placed in the chest. 0 means nothing will be placed there, 1 will apply the amount the loot chest is set to by default, 2 is double, 3 is triple, and so on. Once you have your type and amount of loot rolls selected, simply exit the GUI, and then you can right click with the tool to place the loot chest. You can place double chests by simply right clicking again next to an existing loot chest of the same type. You should NOT open these chests, since it will not spawn the loot properly if you have opened it. 
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest2.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/LootChest3.jpg)
 
 ## Advanced Spawner
 AW has method of ensuring mobs spawn in certain places for your builds, in both an advanced mode of placing them in one offs, and more traditional vanilla constant spawning. 
@@ -65,10 +75,17 @@ Before we look at how to use spawner blocks, it’s important to understand a .c
 
 The AW spawner blocks are designed to register all mobs, creatures and NPC’s provided by Minecraft and by every Mod you have loaded in your personal game. Because many entities are registered in this class by mods, that are not really mobs at all, this makes a very long list for the tool, so we have “excluded” a whole host of such entities from various mods – and they appear as in the pic above, on the exclusion list, so will not appear in the selection GUI for the spawner in game. If you are finding that mods we have not covered are also adding too many irrelevant or unneeded entities to your mob spawner, you can add those items to the list above too. (post your additions on the AW forum or discord if you wish us to add them to the mod as standard exclusions) If you find you actually want to be able to select entities we have excluded – simply delete the entry in the list above, and it will reappear in the tools selection list in game. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Spawning1.jpg)
+
 There are two methods of using the AW Spawning Tools. The first is by using the mob spawner placement tool (wand), and the second is manually placing the block, which will require putting the entity in manually. 
 
 The placement tool method, which allows for rapidly stocking a structure with many of the same type of a mob, is the easiest method. To start, grab the mob spawner wand tool, only in creative, and the spawn egg or NPC item for the mob you want to set the spawner for. Spawn the mob, and right click it with the wand; the mob will disappear and the wand will be set to place down a spawner of that mob. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Spawning2.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Spawning3.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Spawning4.jpg)
 
 With an empty hand, you can access the GUI of the spawners you’ve placed down. This GUI has all the control options for the block, which will explained in detail in below. 
 
@@ -142,22 +159,35 @@ Now that you know how to use everything to make your builds as you want them, An
 
 To begin, we will go over how to use the Structure Scanner Item and the Structure Block. First, the Scanner can only scan in cubes and rectangular prisms, so pick out corners of structure, and ensure the outline of these corners include the whole structure. On one of these corners, build a 1x1 block pillar of any material up to the maximum height of the structure, again, ensuring that it includes all parts of the structure you want to include. AW automatically removes overhanging trees and other things that “float” above during World Gen. Remove the bottom portion of this pillar before you start scanning. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning1.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning2.jpg)
 
 Now, if you want to be able to update this structure and update the template, place the Structure Scanner Block on the side of the structure area, level with the “floor” level
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning3.jpg)
 
 Now, with the Structure Scanner Item in your hand, go to the opposite corner of your structure and go down to the lowest block to include all you want to. Hovering over this block, a white bounding box will appear around it, and you can press “Z” to start scanning. The bounding box will now stick there, and a message saying, “Set First Position (1/4)” will appear. Now fly up to the opposite corner and fly to where the pillar used to be, and hovering over the upper block, the bounding box will expand to the whole area. Now press “Z” again on this block, and a message will appear “Set Second Position (2/4)”. Now, you MUST destroy the blocks you used to for this upper pillar area, or they will be included in the structure, just floating there. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning4.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning5.jpg)
 
 Once you have added the second point, you may fly around and make use of the white bounding box to make sure everything you want included is included. A green bounding box will appear, and this shows “ground level” or what the structure will consider when spawning as ground. When you hover a block in this level, it will show a green bounding box around that block, and this is also the “offset” position. When you spawn a structure using the Structure Builder item or the Survival Structure builders, the structure will be created with this block being right in front of you. Once you are happy with your offset, press “Z”, and you will receive the message “Set Third Position (3/4)”. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning6.jpg)
 
 Now, you can right click with the Scanner Item anywhere in the air to open a GUI. You can also at this time, place the Scanner Item inside the Scanner Block, by opening it with right click. The GUIs for both are essentially the same, with the Scanner Block just serving a physical way in a Structure World to save the Scanner item, and enable quick updating of the structure template.
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning7.jpg)
 
 ### GUI
 * Now, starting in this GUI, the first thing you must do is input a name, such as the example “RuinGenericSmall” in the above image. It could be useful to create a naming convention, since it is easier to find the structure later, and to organize them. 
 * Next, you can choose to check or not check the “Include in Game Immediately?” option, which determines whether or not the structure will be loaded up into your current game. If you leave it unchecked, the structure template will still be created, but it will not appear in your current session, instead being placed in the “export” folder in the “Structure” folder inside the AW config folder. 
 * Now will we look at the “Setup Validation” button, which will determine how structures spawn in, enabling world gen, enabling survival building, etc. 
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning8.jpg)
+
 * Along the top of this GUI, you will see the various generation types, Ground, Underground, Sky, Water, Underwater, Island, and Harbor (Currently WIP and disabled). Ground is the most common, so it is alright to leave that there for most structures. 
 * Next, you can see the tick boxes, the first of which is Dynamic Block Reassignment, which will spawn blocks in your structures for the appropriate biome it spawns in, such as Oak Wood Logs being replaced with Birch Wood Logs in a Birch Forest. 
 * Enable World Gen will set the structure as being able to spawn during World Generation. 
@@ -174,17 +204,23 @@ Note: For the following options, it is important to understand that AW structure
 * Preserve Blocks means that when your structure spawns the ground and foliage blocks of the world it spawns into are not removed and are left to mix with the blocks of your structure, wherever there is an “air” block in your structure. You can use this feature to create ruins with no ground attached to them, and scan and set a nominal ground height without any ground present in the model - this way the program buries them naturally into the ground at the nominal height you select as ground level, but does not delete or flatten underlying terrain, or remove trees and bushes, so the ruins look very natural. 
 * Once you have this set to your liking, hit the “Done” button in the upper right hand corner, which will return you to the main GUI.  
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning9.jpg)
+
 ### Biome Selection GUI
 Next we will take a look at the Biome Selection GUI 
 
 
 You will notice a very long list as the main object in this GUI, and it contains every biome in your setup, including any modded biomes loaded in the game at that time. The checking the “Biome Whitelist” tickbox enables selecting individual biomes, by scrolling through the list, or search for it in the search bar above. Not checking the tickbox will cause this structure to spawn in EVERY possible biome. Once you have selected the biomes you like, click “Done” in the upper right hand corner, which will return to the main GUI. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning10.jpg)
+
 ### Dimension Selection GUI
 We will now look at the Dimension Selection GUI.
 
 
 This GUI allows you to select dimensions that the structure should spawn in. If you want your structure to spawn in the Overworld only, simply ignore this section. Otherwise, simply enter the ID number of the dimension and click the “+” box – this will add it to the list below. Add as many as you wish and then hit “done”, which will return you to the Main GUI.
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Scanning11.jpg)
 
 ### Mod Selection GUI
 Next, we’ll look at the Mod Selection GUI
@@ -195,18 +231,19 @@ This GUI allows you to specify which mods are necessary for this structure to wo
 ### Finalization
 Now that we’ve gone over every option, and you have them setup as you like, hit “Export” to finish the structure, and it should be in-game if you selected the “Include immediately” tick box. You can check your structure out using the Structure builder, check its section to learn more. If you’re using the Scanner Block, you can make changes to your structure, and then hit “Export” again to copy the changes over the template. If you made changes and want to revert the structure back to how it was in the template, hit “Restore”. 
 
-
-
-
 ## Structure Builder
 The Structure Builder item allows anyone in Creative mode to spawn in any structure in an instant. It works very simply, right click to open the GUI, select the Structure in the list you’d like, and then hit “Done” to close the GUI. You can use the search bar to find the structure in longer lists. Along the right side of the GUI, structures that are enabled for Survival building will display the required items. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Creative_Builder1.jpg)
 
 With the Structure Builder in your hand, anytime you hover it over any block, it will begin to display a preview of the structure you selected. For larger structures this may cause lag as it does this; avoid having the Item in your hand while moving, if necessary. If you shift right-click while selecting a block with the Builder Item, that block will be selected as the spawn point, and the preview will be tied to this point. You may now fly around and observe the preview and how it will look when it is placed. You may hit the “Z” key to place the structure, and it will be spawned in immediately. There is NO way to reverse this, so it is recommended to make sure you have the spawn point in the correct place. 
 
 ## Drafting Stations and Survival Structure Builders
 The Drafting Station is used to create Survival Structure Builders, which can be worked on by Craftsman NPCs to build the structure. Once you have made a Drafting Station, you open it’s GUI by right clicking. You can pick the structure you want by hitting the “Select Structure”, which open a GUI that looks the same as the Structure Builder Item GUI, but the list only contains structures that have the “Survival” tag. Once you have the structure selected, a button “Start” will appear, and the required items will appear in a list in the lower right hand corner area. Press the “Start” button, and begin putting in the required items into the Input slots. They will begin to disappear, and when all the required items have been provided, a Survival Structure Builder will be outputted. 
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Survival_Builder1.jpg)
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Survival_Builder2.jpg)
 
 Once you have the Survival Structure Builder block, simply take it to where you’d like the structure to be, place it, and have Craftsman NPCs work on it. The Player may also use a hammer to work on the Builder. The Builder will first clear out blocks obstructing its own placement, then begin construction. 
 
