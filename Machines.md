@@ -1,6 +1,8 @@
 # Ancient Warfare Machines
 The Ancient Warfare Machines are a way to automate most functions in Minecraft, and all of them use Torque as energy to perform its task. The Machines can also be worked on by an appropriate NPC worker. All Machines use a side of the block specific inventory system, since most Machines have multiple inventories, and the side of the block determines which inventory items are going to be located. These Sides can be customized by clicking on the button “Sides” located on the bottom left corner of most Machine GUIs. By default, the “Top” inventory is set to the bottom of the block, the “Middle” inventory is set to the front of the block, and the “Bottom” inventory is set to the top of the block.
  
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Sides_GUI1.jpg)
+
 Ancient Warfare strives to be compatible with as many mods as possible, and is currently directly compatible with Biomes O’ Plenty’s trees, fruits, and grass (for tilling) , Forestry’s trees, Harvestcrafts fruits, Growthcraft's Apples, Hops, Grapes, Bamboo, and Rice, Immersive Engineering’s hemp, Natura’s crops, trees, and fruits, Ore Berries’ fruits, Ore Shrubs’ fruits, Rustic’s trees and fruits, and Random Thing’s fertilized dirt. If you have a mod that AW does not support, please do contact the AW Dev team!
 
 ### Crop Farm
@@ -12,10 +14,10 @@ The Fruit Farm plants and harvests cocoa beans in vanilla, and many modded fruit
 ### Animal Farm
 The Animal Farm allows for the automated feeding and harvesting of livestock. The maximum number of allowed adult animals per type is configurable via the “Other” button in the main GUI.  Harvested items are placed into the top inventory area.  Feed items for the animals may be placed into the middle inventory area. The lower inventory can be used for buckets for milking cows, and shears for shearing sheep. Animals will only be fed if there are two adult and breed-ready animals available. Can use bounds, enchanted tools, and quality tools upgrades.
 
-
-
 ### Tree Farm
 The Tree Farm plants saplings and harvests logs from grown trees.  The blocks to be planted and harvested may be adjusted in the ‘Bounds’ adjustment GUI.  Harvested resources will be placed into the upper inventory area.  Saplings to be planted should be inserted into the middle inventory area.  The lower area is reserved for Bonemeal, which will be used to speed the growth of any saplings after planting has been done. Can use bounds, enchanted tools, and quality tools upgrades. 
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Tree_Farm_Bounds1.jpg)
 
 ### Fish Farm
 The Fish Farm provides an automated means for catching fish (all vanilla types) as well as ink.  More water in and below the bounds of the fish farm will result in faster production.  Can enable/disable the catching of fish and/or ink through the “Other” GUI.  Can use bounds, enchanted tools, and quality tools upgrades.
