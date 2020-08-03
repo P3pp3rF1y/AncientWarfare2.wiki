@@ -9,6 +9,8 @@ The Ancient Warfare Hammer item can be used by the player to produce torque, to 
 ### Windmill
 The Windmill is a multi-block structure for generating torque. It consists of a windmill control block and windmill blade blocks. The size of the windmill blade blocks being any odd size from a minimum of 5x5 to a maximum of 17x17, one block thick. Once the blade blocks are correctly arranged, they will render into the actual blades of a windmill. Place the windmill controller block on either side of the central shaft of the blades. Two control blocks will provide no benefit, only one controller will receive power. The larger the windmill, the more Torque is outputted.
 
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Windmill1.jpg)
+
 ### Waterwheel
 The Waterwheel consists of the Waterwheel controller block, and some source of flowing water. The Waterwheel must face towards the source of flowing water, and once it is correctly oriented, the waterwheel will render and begin spinning. The waterwheel requires at least 3x3 blocks centered about the controller to render. 
 
