@@ -1,7 +1,8 @@
 # Ancient Warfare NPC Nations and Tribes
 ### Player Teams and Relations with Nations and Tribes
 Every Machine, Warehouse, and NPC placed by a Player belongs to that Player, and by default, are not accessible by other Players. In order to allow your friends to access your owned blocks and NPCs, you must add them to your team. This can be done by adding yourself and them to the same team using the vanilla scoreboard commands. Essentially, the commands you need are “/scoreboard teams add YOUR_TEAM_NAME” and “/scoreboard teams join YOUR_TEAM_NAME”. The command to add the team is only needed to be done once, and then you and any others may use the second join command to join the team. More advanced team options can be found out by looking up the usage of the scoreboard commands on the Minecraft Wiki. You can also join a team by using the Team features in the FTBUtils mod. 
-If you want to change your relations with Nations or Tribes, you may trade with Traders specific to that Nations or Tribes. This will eventually make them not hostile to you, but they will be merely friendly with you. There is no way to join a Nations or Tribes, and this is an intended feature. The factions in the world are meant to be a present, independent force in your world, not something you can just join or take over from the inside. 
+
+There is no way to join a Nations or Tribes, and this is an intended feature. The factions in the world are meant to be a present, independent force in your world, not something you can just join or take over from the inside. Most Neutral or Friendly NPC Nations and Tribes have traders that players can interact with.
 
 
 Welcome to the Castellans Guide to the peoples and creatures of Ancient Warfare. In the world of AW players will meet many different civilizations and tribes with which to interact with. Some will be friendly, some neutral, and some hostile.
@@ -38,7 +39,6 @@ In the lands of the Norska, the old Norse Gods hold sway and woe to the travelle
 Norska Runecasters are priests of fearsome power – being able to summon Valkyries against intruders.
 Norska raiders may be encountered at sea in their terrible dragon prowed Longships. Norska raiding parties may be discovered everywhere, especially near rivers or coasts - perhaps they are on their way to loot your own humble dwelling even as you read? 
 Norskas are enemies of almost everyone, having no love for Orcs, Empires or Witchbaners in particular. 
-Norska traders specialise in northern woods, furs and leathers, amber and weapons.
 
 ### Xoltecs
 Flag Colour (Orange) 
@@ -47,7 +47,6 @@ Xoltec settlements are often found perched high on Mesa plateau where complex ir
 The Xoltecs are a military society having many castes of warriors belonging to different orders – the Jaguar Knights and Eagle Knights being amongst the most skilled and ferocious. Xoltec weapons are made from obsidian and can inflict great damage. 
 Xoltecs are insular and are rarely encountered outside their high barren Mesa’s. \nXoltec Death Priests are the true rulers of Xoltec society and are greatly feared. Those of highest power can often summon Demons from the Nether to attack intruders, and their temples are often filled with treasures offered to their Demonic Gods. However, travellers and adventurers should beware, for they also are protected by many guardians and tricks and traps. 
 Xoltecs are feared by other tribes and kingdoms due to their habit of sacrificing travellers to their Demonic Gods and are consequently at war with everyone. 
-Xoltec traders specialise in gems, obsidian, colourful dyes and the produce of their intensive farming.
 
 ### The Empire
 Flag Colour (Purple) 
@@ -55,7 +54,6 @@ The Empire is eternal, or so its Lords proclaim, and many across the world belie
 Empire troops consist of the Empire Guards – the elite fighting men of the Emperors Legions and Empire Knights whose lance armed armoured prowess is thought by many to be invincible. They are supported by staunch Halberdiers and Longbowmen and by mounted border guard horse archers. 
 Empire castles, outposts and towers protect their lands and have a seemingly inexhaustible supply of soldiers. 
 The Empire is allied to the Witchbane faction and neutral towards the Guardians and Nogg factions. Everyone else, they are at war with and see as objectives to be conquered and ground beneath their heel. 
-Empire Traders have a wide range of goods and materials; however, they only accept other materials or Empire Coin in return.
 
 ### Noggs
 Flag Colour (Emerald Green) 
@@ -69,7 +67,6 @@ Flag Colour (White)
 The religion of the Empire is the Holy Church and it forms a separate allied faction of the Empire. Always seeking to destroy evil, the undead and anything non-human, it also attempts to destroy the temples and worship places of any other gods. In a sense, the Witchbane is the aggressive crusading arm of the Empires expansion. Witchbane fortifications are usually castles and can be vast affairs with many, many defenders. 
 Witchbaners are the military arm of the Empire Church intended to conquer and convert the heathen tribes and nations. They are armoured and efficient warriors and tough to overcome. 
 Witchbane priests have strong healing abilities and can resurrect fallen Witchbaners in battle. Those of the highest power may also summon an Angelic warrior to assist them. 
-Witchbane traders specialise in books, paper, feathers and ink sacs. They accept Empire Coins and some materials in exchange.
 
 ### Sarkonids
 Flag Colour (Red) 
@@ -77,8 +74,6 @@ In sweltering deserts may be encountered the desert strongholds of the Sarkonids
 Sarkonids are a friendly nation and try to live peaceably but will defend themselves forcefully if attacked. 
 Sarkonid Emirs are skilful and cunning fighters and are difficult to beat because of their speed. 
 Sarkonid priests can resurrect fallen Sarkonids in battle and may call upon desert Djinns to aid them. 
-Sarkonid traders have a very wide range of materials and items to trade and Sarkonid bazaars are legendary places to visit and trade.
-
 
 ***
 ## Tribes
@@ -86,14 +81,12 @@ Sarkonid traders have a very wide range of materials and items to trade and Sark
 Flag Colour (Green) 
 On the plains and prairies and the redwood and maple forests of the world, the wandering clan villages of the noble Bufflokas may be discovered. Proud and tenacious horse warriors, the Bufflokas hunt buffalo and beaver and cultivate corn and rice. Buffloka camps are made up of wigwams and lodges and are heavily defended, not by fortifications, but by the great numbers of warriors each camp supports and can call for reinforcement. 
 Buffloka Chieftains are valiant and hard to kill warriors, and Buffloka Shaman have healing abilities and may summon the Totem spirits to defend a village. 
-Buffloka traders specialise in furs and leathers beef steaks and accept tools and weapons in exchange.
 
 ### Zimba
 Flag Colour (Yellow) 
 On the broad Savannas, amidst the roving herds of elephants, buffalo and zebra are to be found the tribal villages of the mighty Zimba. Although renowned as a peace loving agricultural people, nevertheless the Zimba have many skilled and courageous warriors – their Leopard Warriors are greatly feared by those who have encountered them. 
 The Zimba may be met in their villages and their warrior patrols may be encountered on the savanna and savanna plateau. Zimba horsemen are swift and their bow shots long ranged and accurate -  they are wary of intruders into their lands and may or may not attack them. 
 Zimba Witchdoctors have healing powers and may summon lions to assist their warriors against intruders. 
-Zimba traders specialise in wheat, animal meat. Leather and hides and like metals in return.
 
 
 ### Pirates
@@ -103,7 +96,6 @@ Pirates may be encountered at sea in ships, or on coastlands or island pirate st
 Pirate Chieftains can be notoriously hard warriors to beat, often possessing magical weapons and armour looted from previous victims. 
 Worst of all, Pirates long ago discovered the secrets of gunpowder so their ships and strongholds are well equipped with cannons.
 Pirate Voodoo Priestesses have strong healing powers to restore their warriors, and can sometimes summon undead pirate comrades to assist them. 
-Pirate traders specialise in selling off the valuables from their ill-gotten gains – so gems, gold, weapons and artefacts they will exchange for often quite mundane items like wood – with which to repair their ships. Pirate traders will always trade for gunpowder.
 
 ### Brigands
 Flag Colour (Brown) 
@@ -111,7 +103,6 @@ In all lands there are those who seek to prey upon their fellows, or the unwary 
 Brigands can be found in tented camps, ruined towers, caves, abandoned villages and old tombs. 
 Brigands are not tough warriors, but often appear in large numbers. 
 Brigand Priests are heretics and whilst the are able to heal their own followers, they are also able to throw poison flasks at their enemies.
-Brigand Traders sell off the items they loot and steal from travellers in return for gold, for Brigands are greedy in the extreme and gold is all they desire.
 
 ### Kongs
 Flag Colour (Dark Green) 
@@ -120,7 +111,6 @@ The Kongs dwell in tree houses concealed amidst the lofty branches of great jung
 Whilst little is known of the Kongs, they are said to worship a giant Ape of some kind and to sacrifice maidens to him at full moons. 
 The Kongs are primitive warriors and rely on bows and arrows and spears to fight from a distance. But beware – sometimes their arrows can be poisoned. 
 Kong Shaman are said to be able to summon giant apes to protect their sacrificial sites, and perhaps the highest powered amongst them may even be able to summon their terrible God himself – the King of Kongs! 
-Kong traders specialise in jungle woods, cocoa and leather and have a fondness for rotten flesh of any kind in return.
 
 ### Orcs
 Flag Colour (dark grey) 
@@ -128,7 +118,6 @@ Wherever the land is dismal and foggy, where it is barren or wasted, or in long 
 Despised by all other races, frequently enslaved and used as warriors by Evil or Demonic factions, the Orcs worship their saviour God Bhaal’ Rogh who it is said will one day give them power over the whole world – a time when all other tribes and kingdoms will be their slaves, thus the brutish Orcs dream. 
 Orc Warlords can be unstoppable warriors, destroying their enemies with brute strength, powerful blows and the ability to absorb damage that would slay a man seven times over. Berserker Uruks are ferocious and deadly – often wielding two weapons in attack, whilst Orc archers are sneaky and cunning, often using fire arrows when raiding.
 Orcs hate all others equally, but have an especial loathing of horsemen and horses, who they will always attack on sight. 
-Orc Traders will trade metals and stone in return for animal flesh or rotten flesh.
 
 ### Demons
 Flag Colour (Scarlet) 
@@ -148,7 +137,6 @@ In dark forests, festering swamps, brooding ruins and deep lightless underground
 Malice creatures can be found in Haunted or Ruined castles, in the mountain top strongholds of Vampire Lords and the wasteland towers of Dark Lords. 
 Evil Sorcerers and Dark Lords can often summon Demons from the Nether. Malice temples and tombs can be rich in treasures, but are haunted terrifying places, infested with guardians, monsters, traps and trickery. 
 The Malice is at war with everyone, but often allied with the Demon, Orc and Undead factions. 
-Malice Traders specialise in potions of harm, poisons and evil magical weapons. But their prices are high and often paid in blood.
 
 ### The Guardians
 Flag Colour (Light Green) 
