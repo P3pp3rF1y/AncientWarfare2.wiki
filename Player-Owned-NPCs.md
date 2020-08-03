@@ -17,15 +17,19 @@ The Town Hall block functions as an auto-assignable upkeep point for its owner�
 The Town Hall additionally serves as a death tracker for any NPCs that died within its range. Players may view this list by pressing the ‘Death List’ button in the Town Hall GUI. The list may be cleared out manually by pressing the ‘Clear List’ button in the death list GUI. Priests use this death list to track potential resurrection targets, so do not clear the list if you want to resurrect any of the NPCs on it.
 
 ### Command Baton
-The Command Baton gives a player the means to issue orders to owned or same-team NPCs.  Each Command Baton stores its own list of NPC targets; multiple Batons may be used for ‘command groups’. The Command Baton also functions as a sword, doing damage equivalent to a same-material sword. The list of commanded NPCs is displayed in the upper-left of the screen. The current target is displayed in the upper-right of the screen. To add or remove an NPC from the list of commanded NPCs, right click while targeting that NPC. Orders are issued to a Batons’ commanded NPCs through the item-interaction keybinds.  Orders are issued with the currently highlighted block or entity as the target. Orders are issued to the entire list of commanded NPCs for that Baton. To issue an order press the corresponding order key.  The currently available keys/commands are: 
-* Z – Clear current command 
-* X – Attack target, or move to target position while attacking any sighted enemies 
-* C – Follow target / Guard target / move to target position / Mount target Horse 
-* V – Set home point, will clear point if sneak is held while issuing order. 
-* B – Set upkeep point, will clear point if sneak is held while issuing order.
+The Command Baton gives a player the means to issue orders to owned or same-team NPCs.  Each Command Baton stores its own list of NPC targets; multiple Batons may be used for ‘command groups’. The Command Baton also functions as a sword, doing damage equivalent to a same-material sword. The list of commanded NPCs is displayed in the upper-left of the screen. The current target is displayed in the upper-right of the screen. To add or remove an NPC from the list of commanded NPCs, right click while targeting that NPC. Orders are issued with the currently highlighted block or entity as the target. Orders are issued to the entire list of commanded NPCs for that Baton. To issue an order press the “Z” key. To cycle between commands, hold sneak and scroll the mouse wheel, the commands will pop up and the last one to show up is the selected Command. The available commands are as follows:
+* Clear Command will clear the current command.
+* Attack/Move-Attack will have the NPC target the selected Entity, or move to the target position while attacking any sighted enemies.
+* Move/Guard/Mount will have the NPCs move to target position, or follow/guard the target Entity, or Mount target Horse 
+* Set Home will set the selected block to be the NPC’s home point. 
+* Clear Home will clear the NPC home point.
+* Set Upkeep will set the selected block to be the NPC’s upkeep point, this would have no proper effect if the selected block is not an inventory block with food. 
+* Clear Upkeep will clear the NPC’s upkeep point.
 
 ## Worker NPC
 The Worker NPC is the generic survival spawned NPC. Without any equipped tools, the NPC does not have any role or job. They must be given a tool to give them a job and the ability to work at the appropriate Machines. The only thing this NPC does is eat your food, so make sure to give them a job as soon as possible. 
+
+![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/NPC_Warning1.jpg)
 
 For all Workers, the material quality of the equipment will contribute to the worker’s effectiveness and work output.  A workers level will also contribute to his effectiveness at his current task. Workers will automatically return to their home point at night or whenever it is raining. If a Worker NPC spots a hostile entity they will broadcast an alert and begin moving towards the nearest Town Hall/home point while attempting to evade the enemy.  If no Town Hall is present, or home point set, they will continue working like normal.  Other nearby NPCs may respond to this broadcast in different manners – other nearby Workers and Utility NPCs will begin to flee as well, while nearby Combat NPCs may move to attack the enemy. 
 	
@@ -57,7 +61,7 @@ Combat Orders function the same as Work Orders when picking points, simply hold 
 Equipping a Combat NPC with a Sword of any material level will turn him into a Soldier. The Combat NPC’s skin will change to the Soldier’s Skin, and if this does not happen, then the Combat NPC is not a Soldier. His damage output is determined by the material level of the sword equipped. Offhand, armor slots, and order slots can be set up however you like. Placing another sword in the Soldier’s offhand will allow the Soldier to dual wield, and the offhand sword will do half as much damage as a sword in the main hand. 
 
 ### Archer
-Equipping a Combat NPC with a Bow will turn him into a Archer. The Combat NPC’s skin will change to the Archer’s Skin, and if this does not happen, then the Combat NPC is not a Archer. His range is the same as a vanilla Skeleton Mob. Offhand, armor slots, and order slots can be set up however you like.
+Equipping a Combat NPC with a Bow will turn him into an Archer. The Combat NPC’s skin will change to the Archer’s Skin, and if this does not happen, then the Combat NPC is not an Archer. In the Archer NPC’s menu is a checkbox marked “Stand Ground”, which can be used to prevent the Archer from moving closer to their target when engaging with one. His range is the same as a vanilla Skeleton Mob. Offhand, armor slots, and order slots can be set up however you like.
 
 ### Commander
 Equipping a Combat NPC with a Command Baton of any material level will turn him into a Commander. The Combat NPC’s skin will change to the Commander’s Skin, and if this does not happen, then the Combat NPC is not a Commander. His damage output is determined by the material level of the Baton equipped. The Commander provides boosts in damage and armor to nearby same team NPCs. Offhand, armor slots, and order slots can be set up however you like. Placing another Baton in the Commander’s offhand will allow the Commander to dual wield, and the offhand baton will do half as much damage as a baton in the main hand.
