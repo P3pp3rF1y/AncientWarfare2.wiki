@@ -29,7 +29,7 @@ AW offers a number of props to be used for dungeon aesthetics, such as the Gallo
 ![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Dungeon_Props1.jpg)
 
 ### Coin Stacks
-AW coins can be placed down to show off your fortune, simply right click with at least eight (8) coins on a block. For every eight coins added to the stack, the model will change until you reach a full sixty-four stack placed. Right click with an empty hand to pick up at least eight coins. This can be down with all four coin types.
+AW coins can be placed down to show off your fortune, simply right click with at least eight (8) coins on a block. For every eight coins added to the stack, the model will change until you reach a full sixty-four stack placed. Right click with an empty hand to pick up at least eight coins. This can be done with all four coin types.
 
 ![](https://github.com/P3pp3rF1y/AncientWarfare2/blob/1.12.x/src/main/resources/assets/ancientwarfare/registry/manual/images/Coin_Stacks1.jpg)
 
