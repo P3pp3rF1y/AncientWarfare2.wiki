@@ -64,4 +64,4 @@ All Vehicles can make use three tiers of Armor and various Upgrades that improve
 * Power Upgrades increase the speed at which the projecticles move. 
 * Pitch extensions extend the Turret Rotation limits. 
 * Turret wedge (+3) increases turret pitch movement (up and down) by +3. 
-* Turret Wedge (-3) increases turret pitch movement (up and down) by +3.
+* Turret Wedge (-3) increases turret pitch movement (up and down) by -3.
